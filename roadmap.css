@@ -1,0 +1,250 @@
+/* ==========================================
+   HAWK ROADMAP SECTION
+========================================== */
+
+#roadmap {
+    width: 100%;
+    padding: 120px 8%;
+    background: #050816;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Background Glow */
+
+#roadmap::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: rgba(0, 212, 255, 0.08);
+    filter: blur(150px);
+    top: -150px;
+    left: -150px;
+}
+
+#roadmap::after {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: rgba(124, 58, 237, 0.08);
+    filter: blur(150px);
+    right: -150px;
+    bottom: -150px;
+}
+
+/* Heading */
+
+.roadmap-title {
+    text-align: center;
+    margin-bottom: 80px;
+    position: relative;
+    z-index: 2;
+}
+
+.roadmap-title h2 {
+    font-size: 48px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.roadmap-title p {
+    font-size: 18px;
+    color: #94A3B8;
+}
+
+/* Timeline */
+
+.timeline {
+    position: relative;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Vertical Line */
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    transform: translateX(-50%);
+    background: linear-gradient(#00D4FF, #7C3AED);
+    box-shadow: 0 0 20px #00D4FF;
+}
+
+/* Roadmap Cards */
+
+.roadmap-card {
+    width: 45%;
+    padding: 30px;
+    margin-bottom: 60px;
+    position: relative;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    transition: all .35s ease;
+}
+
+.roadmap-card:hover {
+    transform: translateY(-8px);
+    border-color: #00D4FF;
+    box-shadow: 0 0 25px rgba(0,212,255,.25);
+}
+
+/* Left Card */
+
+.left {
+    margin-right: auto;
+}
+
+/* Right Card */
+
+.right {
+    margin-left: auto;
+}
+
+/* Timeline Dots */
+
+.roadmap-card::before {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background: #00D4FF;
+    border-radius: 50%;
+    top: 35px;
+    box-shadow: 0 0 15px #00D4FF;
+}
+
+.left::before {
+    right: -51px;
+}
+
+.right::before {
+    left: -51px;
+}
+
+/* Status Badge */
+
+.status {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.development {
+    background: rgba(0,255,163,.15);
+    color: #00FFA3;
+}
+
+.planned {
+    background: rgba(0,212,255,.15);
+    color: #00D4FF;
+}
+
+.future {
+    background: rgba(124,58,237,.15);
+    color: #C084FC;
+}
+
+/* Version */
+
+.version {
+    color: #00D4FF;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+/* Headings */
+
+.roadmap-card h3 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* Description */
+
+.roadmap-card p {
+    color: #CBD5E1;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* Features */
+
+.roadmap-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.roadmap-card ul li {
+    color: #E2E8F0;
+    margin-bottom: 10px;
+    padding-left: 25px;
+    position: relative;
+}
+
+.roadmap-card ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #00FFA3;
+    font-weight: bold;
+}
+
+/* Progress Bar */
+
+.progress {
+    width: 100%;
+    height: 8px;
+    background: #1E293B;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg,#00D4FF,#7C3AED);
+}
+
+/* Responsive */
+
+@media (max-width:900px){
+
+    .timeline::before{
+        left:20px;
+    }
+
+    .roadmap-card{
+        width:calc(100% - 70px);
+        margin-left:70px;
+    }
+
+    .left,
+    .right{
+        margin-left:70px;
+    }
+
+    .left::before,
+    .right::before{
+        left:-50px;
+    }
+
+    .roadmap-title h2{
+        font-size:36px;
+    }
+
+}
