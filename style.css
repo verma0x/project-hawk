@@ -402,18 +402,14 @@ height:300px;
 
 /* ======================= */
 
-.timeline{
-
-    position:relative;
-
-    width:100%;
-
-    max-width:1200px;
-
-    margin:auto;
-
+.timeline{  
+    position:relative;  
+    max-width:1200px;  
+    margin:auto;  
+    padding:50px 0;  
+    display:flex;   
+    flex-direction:column;  
 }
-
 /* Center Line */
 
 .timeline::before{
@@ -448,27 +444,9 @@ height:300px;
 
 .roadmap-card{
 
-    width:45%;
+opacity:1;
 
-    padding:35px;
-
-    background:rgba(255,255,255,.05);
-
-    backdrop-filter:blur(25px);
-
-    border:1px solid rgba(255,255,255,.1);
-
-    border-radius:25px;
-
-    margin-bottom:70px;
-
-    position:relative;
-
-    transition:.4s;
-
-    box-shadow:
-
-    0 15px 40px rgba(0,0,0,.25);
+transform:translateY(0);
 
 }
 
@@ -782,7 +760,23 @@ height:300px;
 
 .timeline::before{
 
-left:25px;
+content:"";
+
+position:absolute;
+
+left:50%;
+
+top:0;
+
+bottom:0;
+
+width:4px;
+
+transform:translateX(-50%);
+
+background:linear-gradient(#00D4FF,#7C3AED);
+
+box-shadow:0 0 20px #00D4FF;
 
 }
 
