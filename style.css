@@ -315,4 +315,504 @@ height:300px;
 
 }
 
+/* =====================================================
+   HAWK ROADMAP
+===================================================== */
+
+#roadmap{
+    width:100%;
+    min-height:100vh;
+    padding:120px 10%;
+    background:#050816;
+    position:relative;
+    overflow:hidden;
+}
+
+/* Background Glow */
+
+#roadmap::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+    height:500px;
+
+    background:#00d5ff15;
+
+    filter:blur(150px);
+
+    top:-120px;
+    left:-120px;
+
+}
+
+#roadmap::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+    height:450px;
+
+    background:#7c3aed15;
+
+    filter:blur(160px);
+
+    right:-120px;
+    bottom:-100px;
+
+}
+
+/* ======================= */
+
+.roadmap-title{
+
+    text-align:center;
+
+    margin-bottom:80px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.roadmap-title h2{
+
+    font-size:52px;
+
+    font-weight:700;
+
+    color:white;
+
+    margin-bottom:15px;
+
+}
+
+.roadmap-title p{
+
+    color:#94A3B8;
+
+    font-size:18px;
+
+}
+
+/* ======================= */
+
+.timeline{
+
+    position:relative;
+
+    width:100%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+/* Center Line */
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:4px;
+
+    height:100%;
+
+    background:linear-gradient(
+
+    to bottom,
+
+    #00D4FF,
+
+    #7C3AED
+
+    );
+
+    box-shadow:0 0 20px #00D4FF;
+
+}
+
+/* ======================= */
+
+.roadmap-card{
+
+    width:45%;
+
+    padding:35px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,.1);
+
+    border-radius:25px;
+
+    margin-bottom:70px;
+
+    position:relative;
+
+    transition:.4s;
+
+    box-shadow:
+
+    0 15px 40px rgba(0,0,0,.25);
+
+}
+
+.roadmap-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#00D4FF;
+
+    box-shadow:
+
+    0 0 40px rgba(0,212,255,.35);
+
+}
+
+/* Left */
+
+.left{
+
+    margin-right:auto;
+
+}
+
+/* Right */
+
+.right{
+
+    margin-left:auto;
+
+}
+
+/* Circle */
+
+.roadmap-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:22px;
+
+    height:22px;
+
+    background:#00D4FF;
+
+    border-radius:50%;
+
+    top:40px;
+
+    box-shadow:
+
+    0 0 20px #00D4FF;
+
+}
+
+/* Left */
+
+.left::before{
+
+    right:-62px;
+
+}
+
+/* Right */
+
+.right::before{
+
+    left:-62px;
+
+}
+
+/* ======================= */
+
+.status{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:50px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    margin-bottom:18px;
+
+}
+
+/* Status Colors */
+
+.development{
+
+    background:#00ffb32a;
+
+    color:#00FFA3;
+
+}
+
+.planned{
+
+    background:#00d4ff22;
+
+    color:#00D4FF;
+
+}
+
+.future{
+
+    background:#7c3aed25;
+
+    color:#B794F4;
+
+}
+
+.research{
+
+    background:#ffaa0025;
+
+    color:#FFC857;
+
+}
+
+/* ======================= */
+
+.roadmap-card h3{
+
+    color:white;
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+}
+
+.roadmap-card p{
+
+    color:#9CA3AF;
+
+    line-height:1.8;
+
+    margin-bottom:20px;
+
+}
+
+/* Feature List */
+
+.roadmap-card ul{
+
+    list-style:none;
+
+}
+
+.roadmap-card ul li{
+
+    margin-bottom:12px;
+
+    color:#D1D5DB;
+
+    position:relative;
+
+    padding-left:28px;
+
+}
+
+/* Checkmark */
+
+.roadmap-card ul li::before{
+
+    content:"✓";
+
+    position:absolute;
+
+    left:0;
+
+    color:#00FFA3;
+
+    font-weight:bold;
+
+}
+
+/* ======================= */
+
+.version{
+
+    font-size:14px;
+
+    color:#00D4FF;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    margin-bottom:8px;
+
+}
+
+/* ======================= */
+
+.progress{
+
+    width:100%;
+
+    height:8px;
+
+    background:#1E293B;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    margin-top:20px;
+
+}
+
+.progress span{
+
+    display:block;
+
+    height:100%;
+
+    width:70%;
+
+    background:linear-gradient(
+
+    90deg,
+
+    #00D4FF,
+
+    #7C3AED
+
+    );
+
+}
+
+/* ======================= */
+
+.roadmap-card:hover .progress span{
+
+    animation:progressMove 2s linear infinite;
+
+}
+
+@keyframes progressMove{
+
+    from{
+
+        background-position:0%;
+
+    }
+
+    to{
+
+        background-position:200%;
+
+    }
+
+}
+
+/* ======================= */
+
+.timeline-dot{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:28px;
+
+    height:28px;
+
+    background:#050816;
+
+    border:4px solid #00D4FF;
+
+    border-radius:50%;
+
+    box-shadow:0 0 30px #00D4FF;
+
+}
+
+/* ======================= */
+
+.roadmap-card{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+}
+
+.roadmap-card.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+    transition:
+
+    opacity .8s ease,
+
+    transform .8s ease;
+
+}
+
+/* ======================= */
+
+@media(max-width:900px){
+
+.timeline::before{
+
+left:25px;
+
+}
+
+.roadmap-card{
+
+width:100%;
+
+margin-left:60px;
+
+}
+
+.left,
+.right{
+
+margin-left:60px;
+
+}
+
+.left::before,
+.right::before{
+
+left:-48px;
+
+}
+
+.roadmap-title h2{
+
+font-size:38px;
+
+}
+
+
 }
